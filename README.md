@@ -26,8 +26,8 @@ GitHub アカウント [filderschoice](https://github.com/filderschoice) が公�
 | --- | --- | --- | --- |
 | sesami-wear | v0.17.0 | 2026-11-21 | プレリリース |
 | ikumemo | v0.1.0 | 2026-11-22 | プレリリース |
-| mimiduku | v0.1.0 | 2026-11-27 | プレリリース |
-| romcha | v1.2.0 | 2026-10-15 | 正式 |
+| mimiduku | v0.2.0 | 2026-11-29 | プレリリース |
+| romcha | v1.3.1 | 2026-11-29 | 正式 |
 | windows-devenv-setup | - | - | - |
 <!-- RELEASES:END -->
 
